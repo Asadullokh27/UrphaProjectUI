@@ -1,0 +1,21 @@
+<section class="gallery-section">
+
+  <div class="container">
+    <div class="gallery">
+      <div class="gallery-header">
+        <h2>Oxirgi natijalar</h2>
+      </div>
+      
+      <div class="gallery-grid">
+        <div *ngFor="let image of images.slice(0, 4)" class="gallery-item">
+          <img [src]="'https://localhost:7123'+image.pictureUrl" [alt]="image.title" class="gallery-image" />
+          <div class="gallery-info">
+            <h3>{{ image.title }}</h3>
+            <p>{{ image.description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</section>

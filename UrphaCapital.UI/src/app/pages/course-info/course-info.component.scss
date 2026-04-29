@@ -1,0 +1,127 @@
+/* Umumiy fon */
+.background {
+  background-color: #1a1a1a; /* To'q fon rangi */
+  // padding: 60px 0;
+  min-height: 100vh; /* Butun ekran bo'ylab bo'lsin */
+  color: #ffffff; /* Oq matn rangi */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 0;
+}
+
+.course-info-section{
+  padding-top: 160px;
+}
+
+/* Kurs ma'lumotlari bo'limi */
+.course-info-section .container {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+/* Kurs ma'lumotlari qutisi */
+.course-info {
+  background-color: #333333; /* To'q kulrang blok */
+  padding: 40px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 1000px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Quti soyasi */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Logotip */
+.logo img {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+/* Kurs ma'lumotlari va rasmni yonma-yon qilish */
+.course-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  width: 100%;
+}
+
+/* Kurs rasmi */
+.course-image {
+  width: 50%; /* Rasmning yon tomoniga joylashishi */
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Yengil quti soyasi */
+}
+
+/* Kurs tavsifi */
+.course-details {
+  width: 50%; /* Yon tomon uchun joy */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Kurs nomi */
+.course-details h2 {
+  font-size: 36px;
+  color: #ffffff; /* Oq matn */
+  margin-bottom: 16px;
+}
+
+/* Kurs tavsifi */
+.course-details p {
+  font-size: 18px;
+  color: #dddddd; /* Oq rang */
+  line-height: 1.6;
+}
+
+/* Sotib olish tugmasi */
+.buy-button {
+  background-color: #ff4500; /* Tugma rangi */
+  color: white;
+  padding: 15px 40px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  align-self: start; /* Tugmani chap tomonda joylashtirish */
+}
+
+.buy-button:hover {
+  background-color: #e63900;
+  transform: translateY(-5px); /* Hoverda tugma ko'tariladi */
+}
+
+/* Responsiv dizayn */
+@media (max-width: 768px) {
+  .course-content {
+    flex-direction: column;
+  }
+
+  .course-image,
+  .course-details {
+    width: 100%; /* Ekran kichik bo'lganda elementlar vertikal joylashadi */
+  }
+
+  .course-details h2 {
+    font-size: 28px;
+  }
+
+  .course-details p {
+    font-size: 16px;
+  }
+
+  .buy-button {
+    font-size: 16px;
+    padding: 12px 30px;
+  }
+}
